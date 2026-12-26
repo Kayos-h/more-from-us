@@ -10,3 +10,6 @@ models/
 training-data/
 *.zip
 .coverage
+
+.vercel
+.env*
