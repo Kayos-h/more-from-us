@@ -1,0 +1,29 @@
+{
+  "model": "models/detector-v5",
+  "threshold": 0.5,
+  "datasets": {
+    "humanized_heldout": {
+      "n": 30,
+      "n_ai": 30,
+      "n_human": 0,
+      "auroc": null,
+      "tpr_at_fpr_1pct": null,
+      "tpr_at_fpr_5pct": null,
+      "accuracy_at_0.5": 0.9667,
+      "mean_ai_prob": 0.9563,
+      "mean_human_prob": null,
+      "by_source": {
+        "humanizer-heldout": {
+          "n": 30,
+          "n_ai": 30,
+          "n_human": 0,
+          "auroc": null,
+          "accuracy_at_0.5": 0.9667,
+          "mean_prob": 0.9563,
+          "detection_rate_at_0.5": 0.9667
+        }
+      },
+      "data": "training/data/humanized_heldout.jsonl"
+    }
+  }
+}

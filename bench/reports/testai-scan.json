@@ -1,0 +1,1000 @@
+{
+  "folder": "C:\\Users\\Nitro\\Desktop\\testai",
+  "summary": {
+    "essays(01-20)": {
+      "n": 20,
+      "mean_humanity_score": 74.3,
+      "mean_ai_probability": 0.357,
+      "mean_classifier": 0.999,
+      "verdict_counts": {
+        "ai": 0,
+        "mixed": 8,
+        "human": 12
+      }
+    },
+    "synthetic(files)": {
+      "n": 20,
+      "mean_humanity_score": 17.8,
+      "mean_ai_probability": 0.477,
+      "mean_classifier": 0.103,
+      "verdict_counts": {
+        "ai": 0,
+        "mixed": 19,
+        "human": 1
+      }
+    }
+  },
+  "rows": [
+    {
+      "file": "01_The_Quiet_Value_of_Morning.txt",
+      "group": "essays(01-20)",
+      "chars": 986,
+      "words": 168,
+      "sentences": 11,
+      "humanity_score": 76.3,
+      "voice": "casual_student",
+      "ai_probability": 0.35,
+      "verdict": "human",
+      "signals": {
+        "stylometric": 0.0,
+        "classifier": 1.0,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Only 0 contraction(s) in 11 sentence(s) (target ~0.5 per sentence).",
+        "Narrow punctuation range (1 type(s) used)."
+      ]
+    },
+    {
+      "file": "02_Why_Cities_Need_Parks.txt",
+      "group": "essays(01-20)",
+      "chars": 1065,
+      "words": 169,
+      "sentences": 13,
+      "humanity_score": 68.9,
+      "voice": "casual_student",
+      "ai_probability": 0.3599,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 0.022,
+        "classifier": 1.0,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Sentence lengths are too uniform (variation 0.33; target 0.40+).",
+        "Only 0 contraction(s) in 13 sentence(s) (target ~0.5 per sentence).",
+        "Narrow punctuation range (0 type(s) used)."
+      ]
+    },
+    {
+      "file": "03_Learning_to_Cook.txt",
+      "group": "essays(01-20)",
+      "chars": 1281,
+      "words": 214,
+      "sentences": 15,
+      "humanity_score": 84.4,
+      "voice": "casual_student",
+      "ai_probability": 0.35,
+      "verdict": "human",
+      "signals": {
+        "stylometric": 0.0,
+        "classifier": 1.0,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Only 0 contraction(s) in 15 sentence(s) (target ~0.5 per sentence)."
+      ]
+    },
+    {
+      "file": "04_The_Life_of_a_Bookshop.txt",
+      "group": "essays(01-20)",
+      "chars": 1273,
+      "words": 206,
+      "sentences": 14,
+      "humanity_score": 83.6,
+      "voice": "casual_student",
+      "ai_probability": 0.35,
+      "verdict": "human",
+      "signals": {
+        "stylometric": 0.0,
+        "classifier": 1.0,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Only 0 contraction(s) in 14 sentence(s) (target ~0.5 per sentence).",
+        "Narrow punctuation range (0 type(s) used)."
+      ]
+    },
+    {
+      "file": "05_How_Rivers_Shape_Landscapes.txt",
+      "group": "essays(01-20)",
+      "chars": 1616,
+      "words": 246,
+      "sentences": 17,
+      "humanity_score": 71.6,
+      "voice": "casual_student",
+      "ai_probability": 0.35,
+      "verdict": "human",
+      "signals": {
+        "stylometric": 0.0,
+        "classifier": 1.0,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Only 0 contraction(s) in 17 sentence(s) (target ~0.5 per sentence).",
+        "Narrow punctuation range (0 type(s) used)."
+      ]
+    },
+    {
+      "file": "06_The_Science_of_Sleep.txt",
+      "group": "essays(01-20)",
+      "chars": 1606,
+      "words": 256,
+      "sentences": 17,
+      "humanity_score": 77.9,
+      "voice": "professional_blog",
+      "ai_probability": 0.4015,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 0.0,
+        "classifier": 1.0,
+        "perplexity": 0.2577
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Only 0 contraction(s) in 17 sentence(s) (target ~0.3 per sentence).",
+        "Narrow punctuation range (1 type(s) used)."
+      ]
+    },
+    {
+      "file": "07_A_Small_History_of_Maps.txt",
+      "group": "essays(01-20)",
+      "chars": 1838,
+      "words": 269,
+      "sentences": 18,
+      "humanity_score": 66.5,
+      "voice": "professional_blog",
+      "ai_probability": 0.3815,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 0.07,
+        "classifier": 1.0,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "navigate"
+      ],
+      "top_reasons": [
+        "Only 0 contraction(s) in 18 sentence(s) (target ~0.3 per sentence).",
+        "Reads too polished: no fragments, sentence-initial And/But/So, or colloquial markers.",
+        "Narrow punctuation range (1 type(s) used)."
+      ]
+    },
+    {
+      "file": "08_The_Art_of_Repair.txt",
+      "group": "essays(01-20)",
+      "chars": 1594,
+      "words": 261,
+      "sentences": 20,
+      "humanity_score": 79.0,
+      "voice": "casual_student",
+      "ai_probability": 0.35,
+      "verdict": "human",
+      "signals": {
+        "stylometric": 0.0,
+        "classifier": 1.0,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Sentence openers repeat too much (65% unique; target 75%+).",
+        "Only 0 contraction(s) in 20 sentence(s) (target ~0.5 per sentence).",
+        "Narrow punctuation range (1 type(s) used)."
+      ]
+    },
+    {
+      "file": "09_Why_Languages_Change.txt",
+      "group": "essays(01-20)",
+      "chars": 1821,
+      "words": 262,
+      "sentences": 22,
+      "humanity_score": 74.6,
+      "voice": "professional_blog",
+      "ai_probability": 0.35,
+      "verdict": "human",
+      "signals": {
+        "stylometric": 0.0,
+        "classifier": 1.0,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Only 0 contraction(s) in 22 sentence(s) (target ~0.3 per sentence).",
+        "Narrow punctuation range (0 type(s) used)."
+      ]
+    },
+    {
+      "file": "10_Designing_Better_Public_Transport.txt",
+      "group": "essays(01-20)",
+      "chars": 2022,
+      "words": 311,
+      "sentences": 21,
+      "humanity_score": 68.1,
+      "voice": "casual_student",
+      "ai_probability": 0.3633,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 0.038,
+        "classifier": 0.9891,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Only 0 contraction(s) in 21 sentence(s) (target ~0.5 per sentence).",
+        "Reads too polished: no fragments, sentence-initial And/But/So, or colloquial markers.",
+        "Narrow punctuation range (0 type(s) used)."
+      ]
+    },
+    {
+      "file": "11_The_Unexpected_Benefits_of_Boredom.txt",
+      "group": "essays(01-20)",
+      "chars": 1844,
+      "words": 289,
+      "sentences": 20,
+      "humanity_score": 69.4,
+      "voice": "professional_blog",
+      "ai_probability": 0.3554,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 0.012,
+        "classifier": 1.0,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Sentence lengths are too uniform (variation 0.33; target 0.40+).",
+        "Only 0 contraction(s) in 20 sentence(s) (target ~0.3 per sentence).",
+        "Narrow punctuation range (1 type(s) used)."
+      ]
+    },
+    {
+      "file": "12_How_Community_Gardens_Work.txt",
+      "group": "essays(01-20)",
+      "chars": 1969,
+      "words": 296,
+      "sentences": 21,
+      "humanity_score": 79.9,
+      "voice": "professional_blog",
+      "ai_probability": 0.35,
+      "verdict": "human",
+      "signals": {
+        "stylometric": 0.0,
+        "classifier": 0.9999,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Only 0 contraction(s) in 21 sentence(s) (target ~0.3 per sentence).",
+        "Narrow punctuation range (0 type(s) used)."
+      ]
+    },
+    {
+      "file": "13_The_Rise_of_Open_Source_Software.txt",
+      "group": "essays(01-20)",
+      "chars": 2486,
+      "words": 351,
+      "sentences": 23,
+      "humanity_score": 79.1,
+      "voice": "professional_blog",
+      "ai_probability": 0.35,
+      "verdict": "human",
+      "signals": {
+        "stylometric": 0.0,
+        "classifier": 1.0,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Only 0 contraction(s) in 23 sentence(s) (target ~0.3 per sentence).",
+        "Narrow punctuation range (0 type(s) used)."
+      ]
+    },
+    {
+      "file": "14_What_Makes_a_Good_Museum.txt",
+      "group": "essays(01-20)",
+      "chars": 2107,
+      "words": 313,
+      "sentences": 21,
+      "humanity_score": 73.2,
+      "voice": "casual_student",
+      "ai_probability": 0.3497,
+      "verdict": "human",
+      "signals": {
+        "stylometric": 0.0,
+        "classifier": 0.9992,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Only 0 contraction(s) in 21 sentence(s) (target ~0.5 per sentence).",
+        "Narrow punctuation range (0 type(s) used)."
+      ]
+    },
+    {
+      "file": "15_A_Practical_Guide_to_Critical_Thinking.txt",
+      "group": "essays(01-20)",
+      "chars": 3307,
+      "words": 503,
+      "sentences": 38,
+      "humanity_score": 80.0,
+      "voice": "academic_clean",
+      "ai_probability": 0.35,
+      "verdict": "human",
+      "signals": {
+        "stylometric": 0.0,
+        "classifier": 1.0,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Only 0 contraction(s) in 38 sentence(s) (target ~0.1 per sentence).",
+        "Narrow punctuation range (1 type(s) used)."
+      ]
+    },
+    {
+      "file": "16_The_Hidden_Engineering_of_a_Bridge.txt",
+      "group": "essays(01-20)",
+      "chars": 3464,
+      "words": 516,
+      "sentences": 36,
+      "humanity_score": 75.7,
+      "voice": "casual_student",
+      "ai_probability": 0.3497,
+      "verdict": "human",
+      "signals": {
+        "stylometric": 0.0,
+        "classifier": 0.9991,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Only 0 contraction(s) in 36 sentence(s) (target ~0.5 per sentence).",
+        "Narrow punctuation range (1 type(s) used)."
+      ]
+    },
+    {
+      "file": "17_The_Future_of_Food_and_Farming.txt",
+      "group": "essays(01-20)",
+      "chars": 3753,
+      "words": 546,
+      "sentences": 38,
+      "humanity_score": 69.9,
+      "voice": "casual_student",
+      "ai_probability": 0.3509,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 0.002,
+        "classifier": 1.0,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Only 0 contraction(s) in 38 sentence(s) (target ~0.5 per sentence).",
+        "Reads too polished: no fragments, sentence-initial And/But/So, or colloquial markers.",
+        "Narrow punctuation range (0 type(s) used)."
+      ]
+    },
+    {
+      "file": "18_Why_Stories_Matter_to_Human_Beings.txt",
+      "group": "essays(01-20)",
+      "chars": 3617,
+      "words": 545,
+      "sentences": 38,
+      "humanity_score": 71.3,
+      "voice": "professional_blog",
+      "ai_probability": 0.35,
+      "verdict": "human",
+      "signals": {
+        "stylometric": 0.0,
+        "classifier": 1.0,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Sentence openers repeat too much (68% unique; target 75%+).",
+        "Only 0 contraction(s) in 38 sentence(s) (target ~0.3 per sentence).",
+        "Reads too polished: no fragments, sentence-initial And/But/So, or colloquial markers."
+      ]
+    },
+    {
+      "file": "19_An_Introduction_to_Ocean_Conservation.txt",
+      "group": "essays(01-20)",
+      "chars": 4225,
+      "words": 606,
+      "sentences": 38,
+      "humanity_score": 69.0,
+      "voice": "professional_blog",
+      "ai_probability": 0.359,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 0.02,
+        "classifier": 0.9999,
+        "perplexity": 0.0
+      },
+      "top_tells": [],
+      "top_reasons": [
+        "Sentence lengths are too uniform (variation 0.33; target 0.40+).",
+        "Only 0 contraction(s) in 38 sentence(s) (target ~0.3 per sentence).",
+        "Reads too polished: no fragments, sentence-initial And/But/So, or colloquial markers."
+      ]
+    },
+    {
+      "file": "20_A_Thoughtful_Approach_to_the_Next_Decade.txt",
+      "group": "essays(01-20)",
+      "chars": 4498,
+      "words": 661,
+      "sentences": 46,
+      "humanity_score": 68.6,
+      "voice": "casual_student",
+      "ai_probability": 0.3625,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 0.028,
+        "classifier": 0.9997,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "significantly"
+      ],
+      "top_reasons": [
+        "Only 0 contraction(s) in 46 sentence(s) (target ~0.5 per sentence).",
+        "Reads too polished: no fragments, sentence-initial And/But/So, or colloquial markers."
+      ]
+    },
+    {
+      "file": "file_01.txt",
+      "group": "synthetic(files)",
+      "chars": 7010,
+      "words": 1133,
+      "sentences": 91,
+      "humanity_score": 16.3,
+      "voice": "casual_student",
+      "ai_probability": 0.4577,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.0221,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "beacon",
+        "consequently",
+        "furthermore",
+        "navigate",
+        "unlock the"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'beacon' (sentence 11), 'consequently' (sentence 47), 'furthermore' (sentence 31), 'navigate' (sentence 5), 'unlock the' (sentence 42)",
+        "Sentence lengths are too uniform (variation 0.15; target 0.40+).",
+        "Sentence openers repeat too much (19% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_02.txt",
+      "group": "synthetic(files)",
+      "chars": 7461,
+      "words": 1208,
+      "sentences": 98,
+      "humanity_score": 11.0,
+      "voice": "casual_student",
+      "ai_probability": 0.462,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.0344,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "furthermore",
+        "beacon",
+        "consequently",
+        "navigate",
+        "notably"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'furthermore' (sentence 79), 'beacon' (sentence 13), 'consequently' (sentence 57), 'navigate' (sentence 18), 'notably' (sentence 93)",
+        "Sentence lengths are too uniform (variation 0.16; target 0.40+).",
+        "Sentence openers repeat too much (17% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_03.txt",
+      "group": "synthetic(files)",
+      "chars": 7108,
+      "words": 1136,
+      "sentences": 92,
+      "humanity_score": 16.4,
+      "voice": "casual_student",
+      "ai_probability": 0.4756,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.0732,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "beacon",
+        "consequently",
+        "furthermore",
+        "navigate",
+        "notably"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'beacon' (sentence 3), 'consequently' (sentence 56), 'furthermore' (sentence 37), 'navigate' (sentence 37), 'notably' (sentence 8)",
+        "Sentence lengths are too uniform (variation 0.14; target 0.40+).",
+        "Sentence openers repeat too much (17% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_04.txt",
+      "group": "synthetic(files)",
+      "chars": 7701,
+      "words": 1244,
+      "sentences": 103,
+      "humanity_score": 18.2,
+      "voice": "casual_student",
+      "ai_probability": 0.4782,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.0807,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "consequently",
+        "beacon",
+        "navigate",
+        "notably"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'consequently' (sentence 44), 'beacon' (sentence 68), 'navigate' (sentence 90), 'notably' (sentence 10)",
+        "Sentence lengths are too uniform (variation 0.15; target 0.40+).",
+        "Sentence openers repeat too much (16% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_05.txt",
+      "group": "synthetic(files)",
+      "chars": 7294,
+      "words": 1183,
+      "sentences": 96,
+      "humanity_score": 12.3,
+      "voice": "casual_student",
+      "ai_probability": 0.4509,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.0027,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "beacon",
+        "notably",
+        "navigate",
+        "unlock the"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'beacon' (sentence 49), 'notably' (sentence 11), 'navigate' (sentence 78), 'unlock the' (sentence 37)",
+        "Sentence lengths are too uniform (variation 0.15; target 0.40+).",
+        "Sentence openers repeat too much (15% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_06.txt",
+      "group": "synthetic(files)",
+      "chars": 7385,
+      "words": 1183,
+      "sentences": 96,
+      "humanity_score": 17.9,
+      "voice": "casual_student",
+      "ai_probability": 0.465,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.0429,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "beacon",
+        "navigate",
+        "consequently"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'beacon' (sentence 65), 'navigate' (sentence 32), 'consequently' (sentence 30)",
+        "Sentence lengths are too uniform (variation 0.14; target 0.40+).",
+        "Sentence openers repeat too much (15% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_07.txt",
+      "group": "synthetic(files)",
+      "chars": 7645,
+      "words": 1213,
+      "sentences": 101,
+      "humanity_score": 23.0,
+      "voice": "casual_student",
+      "ai_probability": 0.6121,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 0.94,
+        "classifier": 0.5402,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "beacon",
+        "navigate",
+        "consequently",
+        "notably"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'beacon' (sentence 93), 'navigate' (sentence 51), 'consequently' (sentence 83), 'notably' (sentence 53)",
+        "Sentence lengths are too uniform (variation 0.14; target 0.40+).",
+        "Sentence openers repeat too much (12% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_08.txt",
+      "group": "synthetic(files)",
+      "chars": 7453,
+      "words": 1200,
+      "sentences": 99,
+      "humanity_score": 34.9,
+      "voice": "casual_student",
+      "ai_probability": 0.327,
+      "verdict": "human",
+      "signals": {
+        "stylometric": 0.702,
+        "classifier": 0.0318,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "unlock the",
+        "navigate",
+        "notably"
+      ],
+      "top_reasons": [
+        "Sentence lengths are too uniform (variation 0.15; target 0.40+).",
+        "Sentence openers repeat too much (14% unique; target 75%+).",
+        "Only 0 contraction(s) in 99 sentence(s) (target ~0.5 per sentence)."
+      ]
+    },
+    {
+      "file": "file_09.txt",
+      "group": "synthetic(files)",
+      "chars": 7136,
+      "words": 1165,
+      "sentences": 95,
+      "humanity_score": 18.5,
+      "voice": "casual_student",
+      "ai_probability": 0.4514,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.0039,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "furthermore",
+        "beacon",
+        "navigate"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'furthermore' (sentence 39), 'beacon' (sentence 3), 'navigate' (sentence 8)",
+        "Sentence lengths are too uniform (variation 0.14; target 0.40+).",
+        "Sentence openers repeat too much (13% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_10.txt",
+      "group": "synthetic(files)",
+      "chars": 7127,
+      "words": 1168,
+      "sentences": 96,
+      "humanity_score": 21.8,
+      "voice": "casual_student",
+      "ai_probability": 0.4571,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 0.964,
+        "classifier": 0.0667,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "beacon",
+        "navigate",
+        "notably"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'beacon' (sentence 8), 'navigate' (sentence 13), 'notably' (sentence 53)",
+        "Sentence lengths are too uniform (variation 0.15; target 0.40+).",
+        "Sentence openers repeat too much (14% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_11.txt",
+      "group": "synthetic(files)",
+      "chars": 7327,
+      "words": 1184,
+      "sentences": 95,
+      "humanity_score": 18.2,
+      "voice": "casual_student",
+      "ai_probability": 0.4676,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.0502,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "beacon",
+        "notably",
+        "navigate"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'beacon' (sentence 55), 'notably' (sentence 40), 'navigate' (sentence 27)",
+        "Sentence lengths are too uniform (variation 0.15; target 0.40+).",
+        "Sentence openers repeat too much (16% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_12.txt",
+      "group": "synthetic(files)",
+      "chars": 7410,
+      "words": 1194,
+      "sentences": 99,
+      "humanity_score": 19.4,
+      "voice": "casual_student",
+      "ai_probability": 0.5951,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.4146,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "beacon",
+        "navigate"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'beacon' (sentence 18), 'navigate' (sentence 14)",
+        "Sentence lengths are too uniform (variation 0.15; target 0.40+).",
+        "Sentence openers repeat too much (11% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_13.txt",
+      "group": "synthetic(files)",
+      "chars": 7066,
+      "words": 1157,
+      "sentences": 92,
+      "humanity_score": 13.7,
+      "voice": "casual_student",
+      "ai_probability": 0.5177,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.1933,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "furthermore",
+        "unlock the",
+        "beacon",
+        "navigate",
+        "notably"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'furthermore' (sentence 20), 'unlock the' (sentence 1), 'beacon' (sentence 73), 'navigate' (sentence 25), 'notably' (sentence 66)",
+        "Sentence lengths are too uniform (variation 0.14; target 0.40+).",
+        "Sentence openers repeat too much (18% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_14.txt",
+      "group": "synthetic(files)",
+      "chars": 7707,
+      "words": 1243,
+      "sentences": 101,
+      "humanity_score": 18.0,
+      "voice": "casual_student",
+      "ai_probability": 0.5013,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.1466,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "consequently",
+        "beacon",
+        "navigate",
+        "unlock the",
+        "notably"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'consequently' (sentence 25), 'beacon' (sentence 92), 'navigate' (sentence 59), 'unlock the' (sentence 38), 'notably' (sentence 78)",
+        "Sentence lengths are too uniform (variation 0.15; target 0.40+).",
+        "Sentence openers repeat too much (15% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_15.txt",
+      "group": "synthetic(files)",
+      "chars": 7384,
+      "words": 1188,
+      "sentences": 95,
+      "humanity_score": 15.8,
+      "voice": "casual_student",
+      "ai_probability": 0.4862,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.1035,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "beacon",
+        "furthermore",
+        "navigate",
+        "consequently",
+        "unlock the"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'beacon' (sentence 60), 'furthermore' (sentence 21), 'navigate' (sentence 2), 'consequently' (sentence 65), 'unlock the' (sentence 61)",
+        "Sentence lengths are too uniform (variation 0.15; target 0.40+).",
+        "Sentence openers repeat too much (18% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_16.txt",
+      "group": "synthetic(files)",
+      "chars": 7466,
+      "words": 1212,
+      "sentences": 99,
+      "humanity_score": 17.4,
+      "voice": "casual_student",
+      "ai_probability": 0.4619,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.0339,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "beacon",
+        "furthermore",
+        "unlock the",
+        "consequently",
+        "navigate"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'beacon' (sentence 23), 'furthermore' (sentence 1), 'unlock the' (sentence 9), 'consequently' (sentence 43), 'navigate' (sentence 1)",
+        "Sentence lengths are too uniform (variation 0.15; target 0.40+).",
+        "Sentence openers repeat too much (11% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_17.txt",
+      "group": "synthetic(files)",
+      "chars": 7381,
+      "words": 1185,
+      "sentences": 96,
+      "humanity_score": 16.3,
+      "voice": "professional_blog",
+      "ai_probability": 0.4531,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.0089,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "beacon",
+        "consequently",
+        "unlock the",
+        "notably"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'beacon' (sentence 67), 'consequently' (sentence 29), 'unlock the' (sentence 41), 'notably' (sentence 6)",
+        "Sentence lengths are too uniform (variation 0.15; target 0.40+).",
+        "Sentence openers repeat too much (15% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_18.txt",
+      "group": "synthetic(files)",
+      "chars": 7375,
+      "words": 1184,
+      "sentences": 97,
+      "humanity_score": 16.6,
+      "voice": "casual_student",
+      "ai_probability": 0.4923,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.1209,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "beacon",
+        "furthermore",
+        "navigate",
+        "notably",
+        "unlock the"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'beacon' (sentence 26), 'furthermore' (sentence 15), 'navigate' (sentence 6), 'notably' (sentence 20), 'unlock the' (sentence 49)",
+        "Sentence lengths are too uniform (variation 0.16; target 0.40+).",
+        "Sentence openers repeat too much (16% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_19.txt",
+      "group": "synthetic(files)",
+      "chars": 7228,
+      "words": 1172,
+      "sentences": 96,
+      "humanity_score": 13.1,
+      "voice": "professional_blog",
+      "ai_probability": 0.473,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.0656,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "consequently",
+        "furthermore",
+        "notably",
+        "beacon",
+        "navigate"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'consequently' (sentence 40), 'furthermore' (sentence 32), 'notably' (sentence 10), 'beacon' (sentence 83), 'navigate' (sentence 41)",
+        "Sentence lengths are too uniform (variation 0.16; target 0.40+).",
+        "Sentence openers repeat too much (18% unique; target 75%+)."
+      ]
+    },
+    {
+      "file": "file_20.txt",
+      "group": "synthetic(files)",
+      "chars": 7421,
+      "words": 1208,
+      "sentences": 97,
+      "humanity_score": 16.7,
+      "voice": "casual_student",
+      "ai_probability": 0.461,
+      "verdict": "mixed",
+      "signals": {
+        "stylometric": 1.0,
+        "classifier": 0.0314,
+        "perplexity": 0.0
+      },
+      "top_tells": [
+        "furthermore",
+        "beacon"
+      ],
+      "top_reasons": [
+        "AI-favorite phrasing found: 'furthermore' (sentence 51), 'beacon' (sentence 42)",
+        "Sentence lengths are too uniform (variation 0.14; target 0.40+).",
+        "Sentence openers repeat too much (15% unique; target 75%+)."
+      ]
+    }
+  ]
+}

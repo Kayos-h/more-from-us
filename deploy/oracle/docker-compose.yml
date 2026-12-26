@@ -1,0 +1,44 @@
+# Humanizer (Veritas) on Oracle Cloud Always Free (A1) — full local stack.
+#
+#   cp .env.example .env   # add GEMINI_API_KEY / GROQ_API_KEY (optional), SITE_DOMAIN
+#   docker compose up -d --build
+#
+# Mounts (see README):
+#   ./models            -> /models            (detector-v3, optionally detector-v4)
+#   ./training/data     -> /app/training/data (extra_humans.jsonl, train.jsonl for extractive mode)
+services:
+  api:
+    build:
+      context: ../..
+      dockerfile: deploy/oracle/Dockerfile
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      VERITAS_CLASSIFIER_MODEL: ${VERITAS_CLASSIFIER_MODEL:-/models/detector-v3}
+      VERITAS_CLASSIFIER_MAXLEN: ${VERITAS_CLASSIFIER_MAXLEN:-256}
+      VERITAS_USE_EMBEDDINGS: "1"
+    volumes:
+      - ./models:/models:ro
+      - ./training-data:/app/training/data:ro
+    expose:
+      - "8000"
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      SITE_DOMAIN: ${SITE_DOMAIN:-localhost}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  caddy_data:
+  caddy_config:

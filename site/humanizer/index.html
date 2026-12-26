@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Humanizer — Detect AI-ish text &amp; rewrite it human | More from us</title>
+  <meta name="description" content="Humanizer scores text for AI-ish signals and rewrites it to read more naturally — a transparent, rule-first toolkit by Hira Laxmi Enterprises.">
+  <meta name="theme-color" content="#eef0f3">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="hz-page">
+  <header class="hz-header">
+    <a class="hz-back" href="../">← <span>More from us</span></a>
+    <a class="hz-brand" href="./" aria-label="Humanizer home">
+      <span class="hz-mark" aria-hidden="true">H</span>
+      <span><strong>Humanizer</strong><em>by Hira Laxmi Enterprises</em></span>
+    </a>
+    <nav class="hz-tabs" role="tablist" aria-label="Sections">
+      <button class="hz-tab active" type="button" role="tab" aria-selected="true" data-tab="detect">Detect</button>
+      <button class="hz-tab" type="button" role="tab" aria-selected="false" data-tab="humanize">Humanize</button>
+    </nav>
+  </header>
+
+  <main class="hz-main">
+    <section class="hz-intro">
+      <p class="hz-eyebrow">Veritas engine · probabilistic, not proof</p>
+      <h1>Detect AI-ish text. <span>Make it read human.</span></h1>
+      <p class="hz-lede">Paste a paragraph to see a humanity score, the signals behind it, and sentence-level risk. Then rewrite it with a transparent, offline rule engine — no account, no tracking.</p>
+    </section>
+
+    <!-- DETECT -->
+    <section id="panel-detect" class="hz-panel active" role="tabpanel">
+      <div class="hz-grid">
+        <div class="hz-card">
+          <div class="hz-card-head">
+            <h2>Text to check</h2>
+            <span id="detect-count" class="hz-meta">0 words</span>
+          </div>
+          <textarea id="detect-text" class="hz-textarea" placeholder="Paste a paragraph or essay here…"></textarea>
+          <div class="hz-actions">
+            <span class="hz-hint">Nothing is stored. Scores are evidence, not proof.</span>
+            <button id="detect-btn" class="hz-btn hz-btn--primary">Detect AI</button>
+          </div>
+          <div id="detect-error" class="hz-error hidden"></div>
+        </div>
+
+        <div class="hz-card hz-result">
+          <div class="hz-empty" id="detect-empty">
+            <div class="hz-empty-ring" aria-hidden="true"></div>
+            <p>Your result will appear here — a humanity score, three signals, and the sentences worth a second look.</p>
+          </div>
+          <div id="detect-result" class="hidden">
+            <div class="hz-score-row">
+              <div class="hz-big" id="det-prob">—</div>
+              <div class="hz-score-meta">
+                <span id="det-verdict" class="hz-badge">—</span>
+                <p>Estimated probability the text reads as AI-generated.</p>
+                <div id="det-signals" class="hz-signals"></div>
+              </div>
+            </div>
+            <h3 class="hz-h3">Reasons</h3>
+            <ul id="det-reasons" class="hz-list"></ul>
+            <h3 class="hz-h3">Sentence risk</h3>
+            <ol id="det-sentences" class="hz-sentences"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HUMANIZE -->
+    <section id="panel-humanize" class="hz-panel" role="tabpanel">
+      <div class="hz-grid">
+        <div class="hz-card">
+          <div class="hz-card-head">
+            <h2>Text to rewrite</h2>
+            <span id="hum-count" class="hz-meta">0 words</span>
+          </div>
+          <textarea id="hum-text" class="hz-textarea" placeholder="Paste AI-sounding text here…"></textarea>
+          <div class="hz-controls">
+            <label>Voice
+              <select id="hum-voice">
+                <option value="auto">auto</option>
+                <option value="casual_student">casual student</option>
+                <option value="professional_blog">professional blog</option>
+                <option value="academic_clean">academic clean</option>
+              </select>
+            </label>
+            <label>Rewrite engine
+              <select id="hum-provider">
+                <option value="offline" selected>offline — rule-based rewrite (works here)</option>
+                <option value="extractive">extractive — human corpus (full server)</option>
+                <option value="chain">chain — gemini → groq (needs keys)</option>
+                <option value="gemini">gemini (needs key)</option>
+                <option value="groq">groq (needs key)</option>
+              </select>
+            </label>
+            <label>Candidates <input id="hum-candidates" type="number" min="1" max="4" value="2"></label>
+            <label>Iterations <input id="hum-iterations" type="number" min="0" max="4" value="1"></label>
+            <label class="hz-check"><input id="hum-surgery" type="checkbox" checked> detector-in-the-loop</label>
+          </div>
+          <div class="hz-actions">
+            <span class="hz-hint">Offline rules: filler phrases, contractions, word choice. Full LLM/corpus modes run on the full server.</span>
+            <button id="hum-btn" class="hz-btn hz-btn--primary">Humanize</button>
+          </div>
+          <div id="hum-error" class="hz-error hidden"></div>
+        </div>
+
+        <div class="hz-card hz-result">
+          <div class="hz-empty" id="hum-empty">
+            <div class="hz-empty-ring hz-empty-ring--alt" aria-hidden="true"></div>
+            <p>Your rewrite will appear here with before/after scores, a faithfulness check, and a full pipeline log.</p>
+          </div>
+          <div id="hum-result" class="hidden">
+            <div class="stats" id="hum-stats"></div>
+            <div class="output-head">
+              <h3 class="hz-h3">Rewritten text</h3>
+              <button id="copy-btn" class="hz-btn hz-btn--ghost hz-btn--sm">Copy</button>
+            </div>
+            <pre id="hum-output" class="hz-output"></pre>
+            <details class="hz-details"><summary>Pipeline log</summary><ul id="hum-log"></ul></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <p class="hz-disclaimer">Humanizer scores are probabilistic evidence, not proof of authorship. Use it to edit your own writing responsibly and follow your institution's integrity policy.</p>
+  </main>
+
+  <footer class="hz-footer">
+    <span>Humanizer · a <a href="https://hlenterprises.com.np" target="_blank" rel="noopener">Hira Laxmi Enterprises</a> tool</span>
+    <a href="../">← More from us</a>
+  </footer>
+
+  <script>
+  (function () {
+    'use strict';
+    const $ = (id) => document.getElementById(id);
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    document.querySelectorAll('.hz-tab').forEach((btn) => btn.addEventListener('click', () => {
+      document.querySelectorAll('.hz-tab').forEach((b) => {
+        const on = b === btn;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-selected', String(on));
+      });
+      document.querySelectorAll('.hz-panel').forEach((p) => p.classList.toggle('active', p.id === 'panel-' + btn.dataset.tab));
+    }));
+
+    async function post(path, body) {
+      const res = await fetch(path, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      });
+      let data = null;
+      try { data = await res.json(); } catch (e) { /* non-json */ }
+      if (!res.ok) throw new Error((data && (data.detail || data.error)) || ('HTTP ' + res.status));
+      return data;
+    }
+
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const wordCount = (t) => (t.trim().match(/\S+/g) || []).length;
+
+    $('detect-text').addEventListener('input', (e) => { $('detect-count').textContent = wordCount(e.target.value) + ' words'; });
+    $('hum-text').addEventListener('input', (e) => { $('hum-count').textContent = wordCount(e.target.value) + ' words'; });
+
+    $('detect-btn').addEventListener('click', async () => {
+      const text = $('detect-text').value.trim();
+      const err = $('detect-error');
+      err.classList.add('hidden');
+      if (!text) { err.textContent = 'Paste some text first.'; err.classList.remove('hidden'); return; }
+      const btn = $('detect-btn');
+      btn.disabled = true; btn.textContent = 'Analyzing…';
+      try {
+        renderDetect(await post('/api/detect', { text }));
+        $('detect-empty').classList.add('hidden');
+        $('detect-result').classList.remove('hidden');
+      } catch (e) {
+        err.textContent = e.message; err.classList.remove('hidden');
+      } finally {
+        btn.disabled = false; btn.textContent = 'Detect AI';
+      }
+    });
+
+    function renderDetect(r) {
+      const pct = Math.round(r.ai_probability * 100);
+      const cls = r.verdict === 'ai' ? 'bad' : r.verdict === 'human' ? 'good' : 'warn';
+      $('det-prob').textContent = pct + '%';
+      $('det-prob').className = 'hz-big ' + cls;
+      $('det-verdict').textContent = r.verdict.toUpperCase() + ' · AI probability';
+      $('det-verdict').className = 'hz-badge ' + cls;
+      $('det-signals').innerHTML = Object.entries(r.signals || {}).map(([k, val]) => {
+        const p = val == null ? null : Math.round(val * 100);
+        const label = p == null ? k + ' · n/a (model not installed)' : k + ' · ' + p + '%';
+        return '<div class="hz-signal"><span class="hz-signal-name">' + esc(label) + '</span>' +
+          '<div class="hz-bar"><span style="width:' + (p || 0) + '%"></span></div></div>';
+      }).join('');
+      $('det-reasons').innerHTML = (r.reasons || []).map((x) => '<li>' + esc(x) + '</li>').join('');
+      $('det-sentences').innerHTML = (r.sentence_scores || []).map((s) => {
+        const c = s.risk >= 0.6 ? 'bad' : s.risk >= 0.4 ? 'warn' : 'good';
+        const why = s.reasons && s.reasons.length ? '<em> — ' + esc(s.reasons.slice(0, 3).join('; ')) + '</em>' : '';
+        return '<li class="' + c + '"><span class="risk">' + Math.round(s.risk * 100) + '%</span><span>' + esc(s.text) + why + '</span></li>';
+      }).join('');
+    }
+
+    $('hum-btn').addEventListener('click', async () => {
+      const text = $('hum-text').value.trim();
+      const err = $('hum-error');
+      err.classList.add('hidden');
+      if (!text) { err.textContent = 'Paste some text first.'; err.classList.remove('hidden'); return; }
+      const btn = $('hum-btn');
+      btn.disabled = true; btn.textContent = 'Rewriting…';
+      try {
+        const r = await post('/api/humanize', {
+          text,
+          voice: $('hum-voice').value,
+          provider: $('hum-provider').value,
+          candidates: parseInt($('hum-candidates').value, 10) || 2,
+          iterations: parseInt($('hum-iterations').value, 10) || 0,
+          surgery: $('hum-surgery').checked,
+        });
+        renderHumanize(r);
+        $('hum-empty').classList.add('hidden');
+        $('hum-result').classList.remove('hidden');
+      } catch (e) {
+        err.textContent = e.message; err.classList.remove('hidden');
+      } finally {
+        btn.disabled = false; btn.textContent = 'Humanize';
+      }
+    });
+
+    function renderHumanize(r) {
+      const stats = [];
+      stats.push('<div class="stat"><span>Humanity score</span><b>' + r.before.score.toFixed(1) + ' → ' + r.after.score.toFixed(1) + '</b><em>' + esc(r.after.label) + '</em></div>');
+      if (r.detector_before != null && r.detector_after != null) {
+        stats.push('<div class="stat"><span>Detector risk</span><b>' + Math.round(r.detector_before * 100) + '% → ' + Math.round(r.detector_after * 100) + '%</b></div>');
+      }
+      if (r.extractive) {
+        stats.push('<div class="stat"><span>Corpus coverage</span><b>' + Math.round(r.extractive.coverage * 100) + '%</b><em>sentences replaced</em></div>');
+        stats.push('<div class="stat"><span>Original kept</span><b>' + Math.round(r.extractive.orig_char_share * 100) + '%</b><em>of characters</em></div>');
+        if (r.extractive.faithful !== undefined) {
+          stats.push('<div class="stat"><span>Length</span><b>' + r.extractive.word_count_out + ' / ' + r.extractive.word_count_in + ' words</b><em>' + Number(r.extractive.length_ratio).toFixed(2) + '×</em></div>');
+          stats.push('<div class="stat"><span>Faithful</span><b>' + (r.extractive.faithful ? 'yes' : 'NO') + '</b><em>recall ' + Math.round(r.extractive.content_recall * 100) + '%</em></div>');
+        }
+      }
+      stats.push('<div class="stat"><span>Voice</span><b>' + esc(r.voice) + '</b></div>');
+      stats.push('<div class="stat"><span>Provider</span><b>' + esc(r.provider) + '</b></div>');
+      stats.push('<div class="stat"><span>Iterations</span><b>' + r.iterations + '</b></div>');
+      $('hum-stats').innerHTML = stats.join('');
+      $('hum-output').textContent = r.text;
+      $('hum-log').innerHTML = (r.log || []).map((l) => '<li>' + esc(l) + '</li>').join('');
+    }
+
+    $('copy-btn').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText($('hum-output').textContent);
+        $('copy-btn').textContent = 'Copied';
+        setTimeout(() => { $('copy-btn').textContent = 'Copy'; }, 1200);
+      } catch (e) { /* clipboard denied */ }
+    });
+
+    function syncProviderControls() {
+      const ex = $('hum-provider').value === 'extractive';
+      ['hum-candidates', 'hum-iterations', 'hum-surgery'].forEach((id) => { const el = $(id); if (el) el.disabled = ex; });
+    }
+    $('hum-provider').addEventListener('change', syncProviderControls);
+    syncProviderControls();
+
+    if (!reduceMotion) {
+      document.querySelectorAll('.hz-card, .hz-intro').forEach((el, i) => {
+        el.style.opacity = '0'; el.style.transform = 'translateY(10px)';
+        el.style.transition = 'opacity .5s ease ' + (i * 70) + 'ms, transform .5s cubic-bezier(.2,.7,.2,1) ' + (i * 70) + 'ms';
+        requestAnimationFrame(() => { el.style.opacity = '1'; el.style.transform = 'none'; });
+      });
+    }
+  })();
+  </script>
+</body>
+</html>

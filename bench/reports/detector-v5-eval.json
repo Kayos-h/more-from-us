@@ -1,0 +1,102 @@
+{
+  "model": "models/detector-v5",
+  "threshold": 0.5,
+  "datasets": {
+    "test": {
+      "n": 2964,
+      "n_ai": 1488,
+      "n_human": 1476,
+      "auroc": 0.9989,
+      "tpr_at_fpr_1pct": 0.9792,
+      "tpr_at_fpr_5pct": 0.996,
+      "accuracy_at_0.5": 0.9825,
+      "mean_ai_prob": 0.9855,
+      "mean_human_prob": 0.0239,
+      "by_source": {
+        "coai-arxiv": {
+          "n": 731,
+          "n_ai": 0,
+          "n_human": 731,
+          "auroc": null,
+          "accuracy_at_0.5": 0.9644,
+          "mean_prob": 0.0424,
+          "fpr_at_0.5": 0.0356
+        },
+        "coai-arxiv-paraphrase": {
+          "n": 750,
+          "n_ai": 750,
+          "n_human": 0,
+          "auroc": null,
+          "accuracy_at_0.5": 0.9773,
+          "mean_prob": 0.9773,
+          "detection_rate_at_0.5": 0.9773
+        },
+        "silentone": {
+          "n": 1483,
+          "n_ai": 738,
+          "n_human": 745,
+          "auroc": 0.9999,
+          "accuracy_at_0.5": 0.9939,
+          "mean_prob": 0.4975,
+          "tpr_at_fpr_1pct": 0.9973
+        }
+      },
+      "data": "training/data/test.jsonl"
+    },
+    "ood_2026": {
+      "n": 700,
+      "n_ai": 56,
+      "n_human": 644,
+      "auroc": 0.9378,
+      "tpr_at_fpr_1pct": 0.4464,
+      "tpr_at_fpr_5pct": 0.8036,
+      "accuracy_at_0.5": 0.9271,
+      "mean_ai_prob": 0.8023,
+      "mean_human_prob": 0.0785,
+      "by_source": {
+        "ood2026-ai": {
+          "n": 56,
+          "n_ai": 56,
+          "n_human": 0,
+          "auroc": null,
+          "accuracy_at_0.5": 0.8036,
+          "mean_prob": 0.8023,
+          "detection_rate_at_0.5": 0.8036
+        },
+        "ood2026-literature": {
+          "n": 306,
+          "n_ai": 0,
+          "n_human": 306,
+          "auroc": null,
+          "accuracy_at_0.5": 1.0,
+          "mean_prob": 0.0058,
+          "fpr_at_0.5": 0.0
+        },
+        "ood2026-pmc-esl": {
+          "n": 183,
+          "n_ai": 0,
+          "n_human": 183,
+          "auroc": null,
+          "accuracy_at_0.5": 0.8361,
+          "mean_prob": 0.2051,
+          "fpr_at_0.5": 0.1639
+        },
+        "ood2026-wikipedia": {
+          "n": 155,
+          "n_ai": 0,
+          "n_human": 155,
+          "auroc": null,
+          "accuracy_at_0.5": 0.9355,
+          "mean_prob": 0.0723,
+          "fpr_at_0.5": 0.0645
+        }
+      },
+      "esl_human": {
+        "n": 183,
+        "fpr_at_0.5": 0.1639,
+        "mean_prob": 0.2051
+      },
+      "data": "training/data/ood_2026.jsonl"
+    }
+  }
+}

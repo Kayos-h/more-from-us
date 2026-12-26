@@ -1,0 +1,11 @@
+# Keep test fixtures / docs / caches out of the serverless bundle upload
+/tests/
+/.pytest_cache/
+/bench/
+/models/
+/data/
+__pycache__/
+*.pyc
+*.zip
+.env*
+/.vercel

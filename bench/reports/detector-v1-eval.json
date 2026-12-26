@@ -1,0 +1,86 @@
+{
+  "model": "detector-v1 (ensemble: stylometric+roberta-openai+gpt2)",
+  "datasets": {
+    "test": {
+      "n": 800,
+      "n_ai": 400,
+      "n_human": 400,
+      "auroc": 0.8332,
+      "tpr_at_fpr_1pct": 0.44,
+      "tpr_at_fpr_5pct": 0.5075,
+      "accuracy_at_0.5": 0.7075,
+      "mean_ai_prob": 0.3656,
+      "mean_human_prob": 0.0961,
+      "by_source": {
+        "coai-arxiv": {
+          "n": 192,
+          "n_ai": 0,
+          "n_human": 192,
+          "mean_prob": 0.1455,
+          "fpr_at_0.5": 0.0156
+        },
+        "coai-arxiv-paraphrase": {
+          "n": 195,
+          "n_ai": 195,
+          "n_human": 0,
+          "mean_prob": 0.1427,
+          "detection_rate_at_0.5": 0.0
+        },
+        "silentone": {
+          "n": 413,
+          "n_ai": 205,
+          "n_human": 208,
+          "mean_prob": 0.3121,
+          "fpr_at_0.5": 0.0048,
+          "detection_rate_at_0.5": 0.8293
+        }
+      }
+    },
+    "ood_2026": {
+      "n": 700,
+      "n_ai": 56,
+      "n_human": 644,
+      "auroc": 0.8676,
+      "tpr_at_fpr_1pct": 0.0357,
+      "tpr_at_fpr_5pct": 0.3571,
+      "accuracy_at_0.5": 0.9157,
+      "mean_ai_prob": 0.2543,
+      "mean_human_prob": 0.0766,
+      "by_source": {
+        "ood2026-ai": {
+          "n": 56,
+          "n_ai": 56,
+          "n_human": 0,
+          "mean_prob": 0.2543,
+          "detection_rate_at_0.5": 0.0357
+        },
+        "ood2026-literature": {
+          "n": 306,
+          "n_ai": 0,
+          "n_human": 306,
+          "mean_prob": 0.0265,
+          "fpr_at_0.5": 0.0033
+        },
+        "ood2026-pmc-esl": {
+          "n": 183,
+          "n_ai": 0,
+          "n_human": 183,
+          "mean_prob": 0.1049,
+          "fpr_at_0.5": 0.0109
+        },
+        "ood2026-wikipedia": {
+          "n": 155,
+          "n_ai": 0,
+          "n_human": 155,
+          "mean_prob": 0.142,
+          "fpr_at_0.5": 0.0129
+        }
+      },
+      "esl_human": {
+        "n": 183,
+        "fpr_at_0.5": 0.0109,
+        "mean_prob": 0.1049
+      }
+    }
+  }
+}

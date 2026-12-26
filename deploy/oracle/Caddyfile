@@ -1,0 +1,11 @@
+# Caddy reverse proxy for the Humanizer. Set SITE_DOMAIN + point DNS at the VM
+# for automatic Let's Encrypt TLS; leave localhost / a bare IP for plain HTTP.
+{$SITE_DOMAIN:localhost} {
+	encode zstd gzip
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+	reverse_proxy api:8000
+}

@@ -1,0 +1,83 @@
+{
+  "own_01_coffee.txt": {
+    "wiki_title": "Coffee",
+    "wiki_sentences": 13,
+    "wiki_chars": 1449,
+    "orig_excerpt": "Consequently, coffee plantations were established across the Caribbean, Latin America, and Southeast Asia.",
+    "orig_chars": 106,
+    "total_chars": 1556,
+    "est_ai_share": 0.068
+  },
+  "own_02_tides.txt": {
+    "wiki_title": "Tide",
+    "wiki_sentences": 11,
+    "wiki_chars": 1432,
+    "orig_excerpt": "",
+    "orig_chars": 0,
+    "total_chars": 1432,
+    "est_ai_share": 0.0
+  },
+  "own_03_bees.txt": {
+    "wiki_title": "Bee",
+    "wiki_sentences": 8,
+    "wiki_chars": 1598,
+    "orig_excerpt": "Why Bees Matter\n\nBees play an essential role in agriculture and natural ecosystems.",
+    "orig_chars": 83,
+    "total_chars": 1682,
+    "est_ai_share": 0.049
+  },
+  "own_04_chess.txt": {
+    "wiki_title": "History of chess",
+    "wiki_sentences": 11,
+    "wiki_chars": 1476,
+    "orig_excerpt": "Additionally, as chess traveled along trade routes, local variations developed, and the rules gradually changed.",
+    "orig_chars": 112,
+    "total_chars": 1589,
+    "est_ai_share": 0.07
+  },
+  "own_05_yawn.txt": {
+    "wiki_title": "Yawn",
+    "wiki_sentences": 11,
+    "wiki_chars": 1486,
+    "orig_excerpt": "Furthermore, yawning may also serve a social function.",
+    "orig_chars": 54,
+    "total_chars": 1541,
+    "est_ai_share": 0.035
+  },
+  "own_06_museums.txt": {
+    "wiki_title": "Museum",
+    "wiki_sentences": 9,
+    "wiki_chars": 1414,
+    "orig_excerpt": "In conclusion, supporting small museums is essential for maintaining a diverse and accessible cultural landscape.",
+    "orig_chars": 113,
+    "total_chars": 1528,
+    "est_ai_share": 0.074
+  },
+  "own_07_ai_study.txt": {
+    "wiki_title": "Study skills",
+    "wiki_sentences": 10,
+    "wiki_chars": 1489,
+    "orig_excerpt": "Third, I write my final answers in my own words without copying generated text.",
+    "orig_chars": 79,
+    "total_chars": 1569,
+    "est_ai_share": 0.05
+  },
+  "own_08_fermentation.txt": {
+    "wiki_title": "Fermentation",
+    "wiki_sentences": 10,
+    "wiki_chars": 1417,
+    "orig_excerpt": "",
+    "orig_chars": 0,
+    "total_chars": 1417,
+    "est_ai_share": 0.0
+  },
+  "own_09_sunday.txt": {
+    "wiki_title": "Sunday",
+    "wiki_sentences": 11,
+    "wiki_chars": 1486,
+    "orig_excerpt": "Moreover, the absence of urgent tasks creates space for reflection and planning for the week ahead.",
+    "orig_chars": 99,
+    "total_chars": 1586,
+    "est_ai_share": 0.062
+  }
+}

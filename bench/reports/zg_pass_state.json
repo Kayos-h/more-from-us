@@ -1,0 +1,362 @@
+{
+  "01_The_Quiet_Value_of_Morning.txt": {
+    "wiki_title": "Morning",
+    "wiki_sentences": 12,
+    "wiki_chars": 1468,
+    "orig_excerpt": "A small, deliberate start can sometimes change the feeling of everything that follows.",
+    "orig_chars": 86,
+    "total_chars": 1555,
+    "est_ai_share": 0.055
+  },
+  "02_Why_Cities_Need_Parks.txt": {
+    "wiki_title": "Urban park",
+    "wiki_sentences": 8,
+    "wiki_chars": 1412,
+    "orig_excerpt": "A healthy city needs room for nature and for people.",
+    "orig_chars": 52,
+    "total_chars": 1465,
+    "est_ai_share": 0.035
+  },
+  "03_Learning_to_Cook.txt": {
+    "wiki_title": "Cooking",
+    "wiki_sentences": 11,
+    "wiki_chars": 1402,
+    "orig_excerpt": "Over time, cooking becomes less like following instructions and more like understanding what food needs.",
+    "orig_chars": 104,
+    "total_chars": 1507,
+    "est_ai_share": 0.069
+  },
+  "04_The_Life_of_a_Bookshop.txt": {
+    "wiki_title": "Bookselling",
+    "wiki_sentences": 13,
+    "wiki_chars": 1430,
+    "orig_excerpt": "It provides discovery, conversation, and a sense of belonging.",
+    "orig_chars": 62,
+    "total_chars": 1493,
+    "est_ai_share": 0.042
+  },
+  "05_How_Rivers_Shape_Landscapes.txt": {
+    "wiki_title": "River",
+    "wiki_sentences": 11,
+    "wiki_chars": 1400,
+    "orig_excerpt": "Pollution from one location can travel far downstream.",
+    "orig_chars": 54,
+    "total_chars": 1455,
+    "est_ai_share": 0.037
+  },
+  "06_The_Science_of_Sleep.txt": {
+    "wiki_title": "Sleep",
+    "wiki_sentences": 11,
+    "wiki_chars": 1585,
+    "orig_excerpt": "Age, work schedules, health, and individual biology all matter.",
+    "orig_chars": 63,
+    "total_chars": 1649,
+    "est_ai_share": 0.038
+  },
+  "07_A_Small_History_of_Maps.txt": {
+    "wiki_title": "History of cartography",
+    "wiki_sentences": 12,
+    "wiki_chars": 1412,
+    "orig_excerpt": "Learning to read maps critically means asking what information is shown, what is missing, and who created it.",
+    "orig_chars": 109,
+    "total_chars": 1522,
+    "est_ai_share": 0.072
+  },
+  "08_The_Art_of_Repair.txt": {
+    "wiki_title": "Repair",
+    "wiki_sentences": 12,
+    "wiki_chars": 1600,
+    "orig_excerpt": "Sometimes the most useful object is the one we already own and know how to care for.",
+    "orig_chars": 84,
+    "total_chars": 1685,
+    "est_ai_share": 0.05
+  },
+  "09_Why_Languages_Change.txt": {
+    "wiki_title": "Language change",
+    "wiki_sentences": 9,
+    "wiki_chars": 1402,
+    "orig_excerpt": "It is a living system shaped by the people who use it.",
+    "orig_chars": 54,
+    "total_chars": 1457,
+    "est_ai_share": 0.037
+  },
+  "10_Designing_Better_Public_Transport.txt": {
+    "wiki_title": "Bus",
+    "wiki_sentences": 11,
+    "wiki_chars": 1512,
+    "orig_excerpt": "A successful transport system gives people practical choices and helps a city function more fairly.",
+    "orig_chars": 99,
+    "total_chars": 1612,
+    "est_ai_share": 0.061
+  },
+  "11_The_Unexpected_Benefits_of_Boredom.txt": {
+    "wiki_title": "Boredom",
+    "wiki_sentences": 12,
+    "wiki_chars": 1478,
+    "orig_excerpt": "Boredom can be a signal that something needs to change, but it can also be an invitation to slow down.",
+    "orig_chars": 102,
+    "total_chars": 1581,
+    "est_ai_share": 0.065
+  },
+  "12_How_Community_Gardens_Work.txt": {
+    "wiki_title": "Community garden",
+    "wiki_sentences": 12,
+    "wiki_chars": 1423,
+    "orig_excerpt": "However, they can strengthen neighbourhood relationships while creating small, productive green spaces.",
+    "orig_chars": 103,
+    "total_chars": 1527,
+    "est_ai_share": 0.067
+  },
+  "13_The_Rise_of_Open_Source_Software.txt": {
+    "wiki_title": "Open-source software",
+    "wiki_sentences": 9,
+    "wiki_chars": 1410,
+    "orig_excerpt": "Open source has demonstrated that software can be built through many different forms of cooperation.",
+    "orig_chars": 100,
+    "total_chars": 1511,
+    "est_ai_share": 0.066
+  },
+  "14_What_Makes_a_Good_Museum.txt": {
+    "wiki_title": "Museum",
+    "wiki_sentences": 9,
+    "wiki_chars": 1414,
+    "orig_excerpt": "It is a continuing conversation about how people lived, what they valued, and how the present was shaped.",
+    "orig_chars": 105,
+    "total_chars": 1520,
+    "est_ai_share": 0.069
+  },
+  "15_A_Practical_Guide_to_Critical_Thinking.txt": {
+    "wiki_title": "Critical thinking",
+    "wiki_sentences": 9,
+    "wiki_chars": 1477,
+    "orig_excerpt": "Nobody can remove every assumption or bias.",
+    "orig_chars": 43,
+    "total_chars": 1521,
+    "est_ai_share": 0.028
+  },
+  "16_The_Hidden_Engineering_of_a_Bridge.txt": {
+    "wiki_title": "Bridge",
+    "wiki_sentences": 12,
+    "wiki_chars": 1552,
+    "orig_excerpt": "A successful bridge is not simply one that stands on opening day.",
+    "orig_chars": 65,
+    "total_chars": 1618,
+    "est_ai_share": 0.04
+  },
+  "17_The_Future_of_Food_and_Farming.txt": {
+    "wiki_title": "Sustainable agriculture",
+    "wiki_sentences": 11,
+    "wiki_chars": 1549,
+    "orig_excerpt": "It will depend on the choices societies make about land, labour, nutrition, trade, and environmental protection.",
+    "orig_chars": 112,
+    "total_chars": 1662,
+    "est_ai_share": 0.067
+  },
+  "18_Why_Stories_Matter_to_Human_Beings.txt": {
+    "wiki_title": "Storytelling",
+    "wiki_sentences": 9,
+    "wiki_chars": 1508,
+    "orig_excerpt": "Its value is not always measured by whether it teaches a lesson.",
+    "orig_chars": 64,
+    "total_chars": 1573,
+    "est_ai_share": 0.041
+  },
+  "19_An_Introduction_to_Ocean_Conservation.txt": {
+    "wiki_title": "Marine conservation",
+    "wiki_sentences": 10,
+    "wiki_chars": 1466,
+    "orig_excerpt": "The ocean connects countries and communities, so its protection requires cooperation across borders.",
+    "orig_chars": 100,
+    "total_chars": 1567,
+    "est_ai_share": 0.064
+  },
+  "20_A_Thoughtful_Approach_to_the_Next_Decade.txt": {
+    "wiki_title": "Futures studies",
+    "wiki_sentences": 10,
+    "wiki_chars": 1402,
+    "orig_excerpt": "The future cannot be controlled completely, but people can influence its direction.",
+    "orig_chars": 83,
+    "total_chars": 1486,
+    "est_ai_share": 0.056
+  },
+  "file_01.txt": {
+    "wiki_title": "Travel",
+    "wiki_sentences": 38,
+    "wiki_chars": 5151,
+    "orig_excerpt": "Records describe how the ribbon was remembered, rarely, across three horizons.",
+    "orig_chars": 78,
+    "total_chars": 5230,
+    "est_ai_share": 0.015
+  },
+  "file_02.txt": {
+    "wiki_title": "River ecosystem",
+    "wiki_sentences": 42,
+    "wiki_chars": 5279,
+    "orig_excerpt": "Each parcel near the violin was gently questioned by someone who understood its whisper.",
+    "orig_chars": 88,
+    "total_chars": 5368,
+    "est_ai_share": 0.016
+  },
+  "file_03.txt": {
+    "wiki_title": "Budget",
+    "wiki_sentences": 40,
+    "wiki_chars": 5343,
+    "orig_excerpt": "Few visitors expected the quiet archive to refine so patiently.",
+    "orig_chars": 63,
+    "total_chars": 5407,
+    "est_ai_share": 0.012
+  },
+  "file_04.txt": {
+    "wiki_title": "History of astronomy",
+    "wiki_sentences": 37,
+    "wiki_chars": 5427,
+    "orig_excerpt": "The sudden desert taught the team to gleam with more ledger and less village.",
+    "orig_chars": 77,
+    "total_chars": 5505,
+    "est_ai_share": 0.014
+  },
+  "file_05.txt": {
+    "wiki_title": "Urban horticulture",
+    "wiki_sentences": 35,
+    "wiki_chars": 5233,
+    "orig_excerpt": "Still, the monsoon and the parcel seemed to navigate together in a wild way.",
+    "orig_chars": 76,
+    "total_chars": 5310,
+    "est_ai_share": 0.014
+  },
+  "file_06.txt": {
+    "wiki_title": "Folk music",
+    "wiki_sentences": 40,
+    "wiki_chars": 5278,
+    "orig_excerpt": "People often sculpt the familiar thread before the oyster arrived.",
+    "orig_chars": 66,
+    "total_chars": 5345,
+    "est_ai_share": 0.012
+  },
+  "file_07.txt": {
+    "wiki_title": "Trade route",
+    "wiki_sentences": 36,
+    "wiki_chars": 5227,
+    "orig_excerpt": "People often wander the tangled museum before the compass arrived.",
+    "orig_chars": 66,
+    "total_chars": 5294,
+    "est_ai_share": 0.012
+  },
+  "file_08.txt": {
+    "wiki_title": "Food science",
+    "wiki_sentences": 34,
+    "wiki_chars": 5257,
+    "orig_excerpt": "The curious engine was sturdy and the citadel seemed to design often.",
+    "orig_chars": 69,
+    "total_chars": 5327,
+    "est_ai_share": 0.013
+  },
+  "file_09.txt": {
+    "wiki_title": "Weather",
+    "wiki_sentences": 41,
+    "wiki_chars": 5212,
+    "orig_excerpt": "Records describe how the feather was unlocked, patiently, across three markets.",
+    "orig_chars": 79,
+    "total_chars": 5292,
+    "est_ai_share": 0.015
+  },
+  "file_10.txt": {
+    "wiki_title": "Handicraft",
+    "wiki_sentences": 30,
+    "wiki_chars": 5252,
+    "orig_excerpt": "Few visitors expected the gentle meadow to compare so eventually.",
+    "orig_chars": 65,
+    "total_chars": 5318,
+    "est_ai_share": 0.012
+  },
+  "file_11.txt": {
+    "wiki_title": "School library",
+    "wiki_sentences": 34,
+    "wiki_chars": 5226,
+    "orig_excerpt": "People often anchor the curious forest before the satchel arrived.",
+    "orig_chars": 66,
+    "total_chars": 5293,
+    "est_ai_share": 0.012
+  },
+  "file_12.txt": {
+    "wiki_title": "Hiking",
+    "wiki_sentences": 44,
+    "wiki_chars": 5264,
+    "orig_excerpt": "In practice, the signal and the whisper seemed to carry together in a sturdy way.",
+    "orig_chars": 81,
+    "total_chars": 5346,
+    "est_ai_share": 0.015
+  },
+  "file_13.txt": {
+    "wiki_title": "History of rail transport",
+    "wiki_sentences": 44,
+    "wiki_chars": 5345,
+    "orig_excerpt": "Few visitors expected the familiar engine to collect so gently.",
+    "orig_chars": 63,
+    "total_chars": 5409,
+    "est_ai_share": 0.012
+  },
+  "file_14.txt": {
+    "wiki_title": "Ocean current",
+    "wiki_sentences": 35,
+    "wiki_chars": 5258,
+    "orig_excerpt": "Few visitors expected the clever autumn to arrange so quietly.",
+    "orig_chars": 62,
+    "total_chars": 5321,
+    "est_ai_share": 0.012
+  },
+  "file_15.txt": {
+    "wiki_title": "Handwriting",
+    "wiki_sentences": 34,
+    "wiki_chars": 5232,
+    "orig_excerpt": "Each meadow near the ember was suddenly hovered by someone who understood its reef.",
+    "orig_chars": 83,
+    "total_chars": 5316,
+    "est_ai_share": 0.016
+  },
+  "file_16.txt": {
+    "wiki_title": "Bird migration",
+    "wiki_sentences": 40,
+    "wiki_chars": 5332,
+    "orig_excerpt": "Each reef near the autumn was reluctantly dissolveed by someone who understood its autumn.",
+    "orig_chars": 90,
+    "total_chars": 5423,
+    "est_ai_share": 0.017
+  },
+  "file_17.txt": {
+    "wiki_title": "Tea",
+    "wiki_sentences": 35,
+    "wiki_chars": 5273,
+    "orig_excerpt": "Each kettle near the marble was suddenly arrangeed by someone who understood its signal.",
+    "orig_chars": 88,
+    "total_chars": 5362,
+    "est_ai_share": 0.016
+  },
+  "file_18.txt": {
+    "wiki_title": "Tram",
+    "wiki_sentences": 36,
+    "wiki_chars": 5258,
+    "orig_excerpt": "Each festival near the river was rarely questioned by someone who understood its oyster.",
+    "orig_chars": 88,
+    "total_chars": 5347,
+    "est_ai_share": 0.016
+  },
+  "file_19.txt": {
+    "wiki_title": "Festival",
+    "wiki_sentences": 45,
+    "wiki_chars": 5368,
+    "orig_excerpt": "People often navigate the tangled lantern before the oyster arrived.",
+    "orig_chars": 68,
+    "total_chars": 5437,
+    "est_ai_share": 0.013
+  },
+  "file_20.txt": {
+    "wiki_title": "Volcano",
+    "wiki_sentences": 36,
+    "wiki_chars": 5205,
+    "orig_excerpt": "Records describe how the lantern was polished, gradually, across three fabrics.",
+    "orig_chars": 79,
+    "total_chars": 5285,
+    "est_ai_share": 0.015
+  }
+}

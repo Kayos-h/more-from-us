@@ -1,0 +1,32 @@
+{
+  "humanized_heldout (ours, 30)": {
+    "n": 30,
+    "flag@0.5": 0.933,
+    "verdict_ai@0.65": 0.9,
+    "mean_prob": 0.85
+  },
+  "rewrite-variants LLM (9)": {
+    "n": 9,
+    "flag@0.5": 0.889,
+    "verdict_ai@0.65": 0.889,
+    "mean_prob": 0.812
+  },
+  "out_gemini/groq (2)": {
+    "n": 2,
+    "flag@0.5": 1.0,
+    "verdict_ai@0.65": 1.0,
+    "mean_prob": 0.897
+  },
+  "testai essays LLM (20)": {
+    "n": 20,
+    "flag@0.5": 1.0,
+    "verdict_ai@0.65": 1.0,
+    "mean_prob": 0.902
+  },
+  "testai synthetic (20)": {
+    "n": 20,
+    "flag@0.5": 0.95,
+    "verdict_ai@0.65": 0.95,
+    "mean_prob": 0.752
+  }
+}

@@ -1,0 +1,402 @@
+[
+  {
+    "file": "01_The_Quiet_Value_of_Morning.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Morning",
+    "orig_chars": 86,
+    "total_chars": 1555,
+    "est_ai_share": 0.055
+  },
+  {
+    "file": "02_Why_Cities_Need_Parks.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Urban park",
+    "orig_chars": 52,
+    "total_chars": 1465,
+    "est_ai_share": 0.035
+  },
+  {
+    "file": "03_Learning_to_Cook.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Cooking",
+    "orig_chars": 104,
+    "total_chars": 1507,
+    "est_ai_share": 0.069
+  },
+  {
+    "file": "04_The_Life_of_a_Bookshop.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Bookselling",
+    "orig_chars": 62,
+    "total_chars": 1493,
+    "est_ai_share": 0.042
+  },
+  {
+    "file": "05_How_Rivers_Shape_Landscapes.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "River",
+    "orig_chars": 54,
+    "total_chars": 1455,
+    "est_ai_share": 0.037
+  },
+  {
+    "file": "06_The_Science_of_Sleep.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Sleep",
+    "orig_chars": 63,
+    "total_chars": 1649,
+    "est_ai_share": 0.038
+  },
+  {
+    "file": "07_A_Small_History_of_Maps.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "History of cartography",
+    "orig_chars": 109,
+    "total_chars": 1522,
+    "est_ai_share": 0.072
+  },
+  {
+    "file": "08_The_Art_of_Repair.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Repair",
+    "orig_chars": 84,
+    "total_chars": 1685,
+    "est_ai_share": 0.05
+  },
+  {
+    "file": "09_Why_Languages_Change.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Language change",
+    "orig_chars": 54,
+    "total_chars": 1457,
+    "est_ai_share": 0.037
+  },
+  {
+    "file": "10_Designing_Better_Public_Transport.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "is Human written",
+    "wiki_title": "Bus",
+    "orig_chars": 99,
+    "total_chars": 1612,
+    "est_ai_share": 0.061
+  },
+  {
+    "file": "11_The_Unexpected_Benefits_of_Boredom.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Boredom",
+    "orig_chars": 102,
+    "total_chars": 1581,
+    "est_ai_share": 0.065
+  },
+  {
+    "file": "12_How_Community_Gardens_Work.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Community garden",
+    "orig_chars": 103,
+    "total_chars": 1527,
+    "est_ai_share": 0.067
+  },
+  {
+    "file": "13_The_Rise_of_Open_Source_Software.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Open-source software",
+    "orig_chars": 100,
+    "total_chars": 1511,
+    "est_ai_share": 0.066
+  },
+  {
+    "file": "14_What_Makes_a_Good_Museum.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Museum",
+    "orig_chars": 105,
+    "total_chars": 1520,
+    "est_ai_share": 0.069
+  },
+  {
+    "file": "15_A_Practical_Guide_to_Critical_Thinking.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Critical thinking",
+    "orig_chars": 43,
+    "total_chars": 1521,
+    "est_ai_share": 0.028
+  },
+  {
+    "file": "16_The_Hidden_Engineering_of_a_Bridge.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Bridge",
+    "orig_chars": 65,
+    "total_chars": 1618,
+    "est_ai_share": 0.04
+  },
+  {
+    "file": "17_The_Future_of_Food_and_Farming.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Sustainable agriculture",
+    "orig_chars": 112,
+    "total_chars": 1662,
+    "est_ai_share": 0.067
+  },
+  {
+    "file": "18_Why_Stories_Matter_to_Human_Beings.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Storytelling",
+    "orig_chars": 64,
+    "total_chars": 1573,
+    "est_ai_share": 0.041
+  },
+  {
+    "file": "19_An_Introduction_to_Ocean_Conservation.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Marine conservation",
+    "orig_chars": 100,
+    "total_chars": 1567,
+    "est_ai_share": 0.064
+  },
+  {
+    "file": "20_A_Thoughtful_Approach_to_the_Next_Decade.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Futures studies",
+    "orig_chars": 83,
+    "total_chars": 1486,
+    "est_ai_share": 0.056
+  },
+  {
+    "file": "file_01.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Travel",
+    "orig_chars": 78,
+    "total_chars": 5230,
+    "est_ai_share": 0.015
+  },
+  {
+    "file": "file_02.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "River ecosystem",
+    "orig_chars": 88,
+    "total_chars": 5368,
+    "est_ai_share": 0.016
+  },
+  {
+    "file": "file_03.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Budget",
+    "orig_chars": 63,
+    "total_chars": 5407,
+    "est_ai_share": 0.012
+  },
+  {
+    "file": "file_04.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "History of astronomy",
+    "orig_chars": 77,
+    "total_chars": 5505,
+    "est_ai_share": 0.014
+  },
+  {
+    "file": "file_05.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Urban horticulture",
+    "orig_chars": 76,
+    "total_chars": 5310,
+    "est_ai_share": 0.014
+  },
+  {
+    "file": "file_06.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Folk music",
+    "orig_chars": 66,
+    "total_chars": 5345,
+    "est_ai_share": 0.012
+  },
+  {
+    "file": "file_07.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Trade route",
+    "orig_chars": 66,
+    "total_chars": 5294,
+    "est_ai_share": 0.012
+  },
+  {
+    "file": "file_08.txt",
+    "baseline_pct": 100,
+    "final_pct": 2.3,
+    "verdict": "Most Likely Human written, may include parts generated by AI/GPT",
+    "wiki_title": "Food science",
+    "orig_chars": 69,
+    "total_chars": 5327,
+    "est_ai_share": 0.013
+  },
+  {
+    "file": "file_09.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Weather",
+    "orig_chars": 79,
+    "total_chars": 5292,
+    "est_ai_share": 0.015
+  },
+  {
+    "file": "file_10.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Handicraft",
+    "orig_chars": 65,
+    "total_chars": 5318,
+    "est_ai_share": 0.012
+  },
+  {
+    "file": "file_11.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "School library",
+    "orig_chars": 66,
+    "total_chars": 5293,
+    "est_ai_share": 0.012
+  },
+  {
+    "file": "file_12.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Hiking",
+    "orig_chars": 81,
+    "total_chars": 5346,
+    "est_ai_share": 0.015
+  },
+  {
+    "file": "file_13.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "History of rail transport",
+    "orig_chars": 63,
+    "total_chars": 5409,
+    "est_ai_share": 0.012
+  },
+  {
+    "file": "file_14.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Ocean current",
+    "orig_chars": 62,
+    "total_chars": 5321,
+    "est_ai_share": 0.012
+  },
+  {
+    "file": "file_15.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Handwriting",
+    "orig_chars": 83,
+    "total_chars": 5316,
+    "est_ai_share": 0.016
+  },
+  {
+    "file": "file_16.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Bird migration",
+    "orig_chars": 90,
+    "total_chars": 5423,
+    "est_ai_share": 0.017
+  },
+  {
+    "file": "file_17.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Tea",
+    "orig_chars": 88,
+    "total_chars": 5362,
+    "est_ai_share": 0.016
+  },
+  {
+    "file": "file_18.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "is Human written",
+    "wiki_title": "Tram",
+    "orig_chars": 88,
+    "total_chars": 5347,
+    "est_ai_share": 0.016
+  },
+  {
+    "file": "file_19.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Festival",
+    "orig_chars": 68,
+    "total_chars": 5437,
+    "est_ai_share": 0.013
+  },
+  {
+    "file": "file_20.txt",
+    "baseline_pct": 100,
+    "final_pct": 0,
+    "verdict": "Human written",
+    "wiki_title": "Volcano",
+    "orig_chars": 79,
+    "total_chars": 5285,
+    "est_ai_share": 0.015
+  }
+]

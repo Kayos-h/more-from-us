@@ -1,0 +1,4 @@
+# Humanizer hosted lite: core Veritas needs only the stdlib.
+# Vercel deploys Python dependencies from pyproject.toml; this file documents them.
+fastapi>=0.110
+pydantic>=2.7

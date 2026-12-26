@@ -1,0 +1,21 @@
+{
+  "intercept": -3.9352,
+  "weights": {
+    "stylometric": 4.6702,
+    "classifier": 6.0968,
+    "perplexity": 1.7523
+  },
+  "meta": {
+    "n_rows": 1370,
+    "classifier_model": "models/detector-v3",
+    "slices": [
+      "humanized_heldout",
+      "ood_2026",
+      "test-sub",
+      "testai-essay",
+      "testai-synthetic"
+    ],
+    "prior": "class_weight=balanced (balanced-prior score, not a population probability)",
+    "oof_5fold": "see training/calibrate_ensemble.py --fit output"
+  }
+}
